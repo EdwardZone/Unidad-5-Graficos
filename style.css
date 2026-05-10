@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eef4ff, #dfefff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    color: #1e293b;
+}
+
+.contenedorVentas{
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(37, 99, 235, 0.12);
+    border: 1px solid rgba(59,130,246,0.08);
+}
+
+.contenedorVentas h2{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 35px;
+    letter-spacing: -1px;
+}
+
+/* FORMULARIO */
+
+#formVentas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 40px;
+    background: #f8fbff;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #dbeafe;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+#formVentas label{
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+#formVentas input{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    background: white;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+#formVentas input:focus{
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 5px rgba(59,130,246,0.15);
+}
+
+#formVentas button{
+    grid-column: span 2;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 18px rgba(37,99,235,0.25);
+}
+
+#formVentas button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 12px 22px rgba(37,99,235,0.35);
+}
+
+/* GRAFICO */
+
+canvas{
+    width: 100% !important;
+    max-height: 500px;
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .contenedorVentas{
+        padding: 25px;
+    }
+
+    .contenedorVentas h2{
+        font-size: 2rem;
+    }
+
+    #formVentas{
+        grid-template-columns: 1fr;
+    }
+
+    #formVentas button{
+        grid-column: span 1;
+    }
+}
